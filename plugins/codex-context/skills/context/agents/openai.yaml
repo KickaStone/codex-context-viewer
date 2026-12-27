@@ -1,0 +1,5 @@
+interface:
+  display_name: "Codex Context"
+  short_description: "在本机查看当前会话的上下文组成、请求时间线、Token 用量和 Agent 编队"
+  brand_color: "#3869ED"
+  default_prompt: "使用 $context 打开当前 Codex 会话的上下文查看器。"

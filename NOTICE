@@ -1,0 +1,11 @@
+Codex Context Viewer
+
+This product includes software from dsh-context by bowenliang123 and contributors
+https://github.com/bowenliang123/dsh-context/tree/6d7268877ad24099bb74d5685522a3735f68baeb
+Apache License 2.0. The original license is included in LICENSE.
+
+This independent Codex port adapts its context categories, dashboard design, shell
+program scanner (shared/commands), treemap layout (client/treemap), name colors
+(client/nameColor) and text diff (shared/promptDiff). The Codex rollout reader,
+local service, plugin packaging and React application are specific to this port.
+It is not affiliated with OpenAI, DeepSeek or the upstream maintainers.

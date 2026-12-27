@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+*.log
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+.env*
+release/

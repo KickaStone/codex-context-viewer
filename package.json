@@ -1,0 +1,47 @@
+{
+  "name": "codex-context-viewer",
+  "version": "1.0.1",
+  "description": "A local, read-only Codex context inspector, timeline and multi-agent dashboard",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "bin": {
+    "codex-context": "./plugins/codex-context/dist/context.cjs"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && npm start",
+    "start": "node plugins/codex-context/dist/context.cjs serve",
+    "open": "node plugins/codex-context/dist/context.cjs open",
+    "demo": "npm start -- --demo",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:plugin": "node scripts/plugin-smoke.mjs",
+    "audit:local": "tsx scripts/audit.ts",
+    "screenshots": "npm run build && node scripts/screenshots.mjs",
+    "release": "npm run build && node scripts/release.mjs",
+    "check": "npm run typecheck && npm run test && npm run build && npm run test:e2e",
+    "plugin:install": "node scripts/plugin.mjs install",
+    "plugin:remove": "node scripts/plugin.mjs remove"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "14.2.0",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "diff": "10.0.1",
+    "esbuild": "0.28.2",
+    "lucide-react": "1.96.0",
+    "markdown-it": "15.2.2",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-context",
+  "version": "1.0.1",
+  "description": "Inspect local Codex context, token usage, commands, files and multi-agent timelines.",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Codex Context",
+        "shortDescription": "只读查看本机 Codex 会话的上下文、用量和多 Agent 协作。",
+        "longDescription": "选择 Codex Context 技能打开本地查看器，按步骤回看请求、压缩和工具活动。支持 JSONL 和 Zstandard。需要 Node.js 22.15 或更高版本。",
+        "defaultPrompt": ["打开当前会话的上下文查看器", "查看最近会话的上下文洞察", "汇总本轮上下文和 Token 用量"],
+        "brandColor": "#3869ED",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}
