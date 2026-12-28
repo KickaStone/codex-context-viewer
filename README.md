@@ -1,5 +1,7 @@
 # Codex Context
 
+简体中文 · [English](README.en.md)
+
 在本机查看 Codex 每一次请求带了什么、哪一步让窗口变大，以及多个 Agent 如何协作。界面和交互参考 [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)，数据源改为 Codex 的本机会话日志。
 
 这个项目起于一个实际的调试需求。排查 Codex 为什么没沿用前文、某次工具调用为何占了大量 Token，或者上下文压缩前后发生了什么时，可以回到对应请求，检查当时的输入、工具结果和窗口变化。

@@ -17,6 +17,7 @@ const files = [
   'package.json',
   'package-lock.json',
   'README.md',
+  'README.en.md',
   'LICENSE',
   'NOTICE',
   '.gitignore',
