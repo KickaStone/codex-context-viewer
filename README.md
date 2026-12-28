@@ -2,7 +2,19 @@
 
 在本机查看 Codex 每一次请求带了什么、哪一步让窗口变大，以及多个 Agent 如何协作。界面和交互参考 [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)，数据源改为 Codex 的本机会话日志。
 
+这个项目起于一个实际的调试需求。排查 Codex 为什么没沿用前文、某次工具调用为何占了大量 Token，或者上下文压缩前后发生了什么时，可以回到对应请求，检查当时的输入、工具结果和窗口变化。
+
 本仓库包含可安装的 Codex 插件、独立命令行和浏览器查看器。已附构建产物，**使用时只需 Node.js 22.15 或更高版本**。查看器不需要 API Key，也不用先运行 `npm install`。
+
+## 快速使用 · 交给 Codex 安装
+
+在能访问本机会话日志的 Codex 对话中，附上这份 [README.md](https://github.com/KickaStone/codex-context-viewer/blob/main/README.md) 或直接发它的 GitHub 链接。可以复制下面这句话。
+
+```text
+请按这份 README 在本机安装 Codex Context Viewer，验证安装成功后打开当前会话的上下文查看器，并把可点击的本地链接发给我。
+```
+
+Codex 可以从 [GitHub Releases](https://github.com/KickaStone/codex-context-viewer/releases/latest) 下载并解压预构建包，在安装目录里运行 `npm run plugin:install`，再用 `npm run open -- --no-open` 获取链接。安装步骤需要 Node.js 22.15 或更高版本和支持 `codex plugin` 的 Codex CLI。
 
 ![Codex Context 的会话统计、请求时间线和上下文浏览器，使用虚构的演示数据](docs/context.png)
 
